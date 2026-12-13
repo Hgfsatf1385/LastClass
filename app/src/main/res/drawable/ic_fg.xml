@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- horns -->
+    <path android:fillColor="#111111" android:pathData="M39,40C28,36 24,28 27,20C31,28 39,29 47,33Z M69,40C80,36 84,28 81,20C77,28 69,29 61,33Z"/>
+    <!-- skull-like face -->
+    <path android:fillColor="#D6D3D1" android:pathData="M54,29C40,29 33,40 35,54L40,61L39,72L47,85L54,88L61,85L69,72L68,61L73,54C75,40 68,29 54,29Z"/>
+    <!-- sockets and glowing eyes -->
+    <path android:fillColor="#000000" android:pathData="M38,45L52,54L47,61L39,57Z M70,45L56,54L61,61L69,57Z M54,59L50,67H58Z"/>
+    <path android:fillColor="#FF1A1A" android:pathData="M43,52L49,55L45,57Z M65,52L59,55L63,57Z"/>
+    <!-- screaming mouth with fangs -->
+    <path android:fillColor="#1A0000" android:pathData="M44,70Q54,66 64,70L60,83Q54,87 48,83Z"/>
+    <path android:fillColor="#F5F5F4" android:pathData="M45,70L48,77L50,69Z M58,69L60,77L63,70Z M49,83L51,78L53,85Z M55,85L57,78L59,83Z"/>
+    <!-- blood -->
+    <path android:fillColor="#B91C1C" android:pathData="M52,29L56,29L55,42L54,47L53,40Z"/>
+</vector>
